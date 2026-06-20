@@ -249,6 +249,23 @@ input[type='color'] {
   accent-color: #5ee7ff;
 }
 
+.site-footer {
+  display: flex;
+  justify-content: center;
+  padding: 0 1.2rem 1.4rem;
+}
+
+.site-footer a {
+  color: #8fe7ff;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
 @media (max-width: 1100px) {
   .app-shell {
     grid-template-columns: 1fr;

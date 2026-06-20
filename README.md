@@ -24,8 +24,8 @@ If you already have Python installed, the command above is enough. If you prefer
 ## Demo
 
 Watch the screencast demo here: 
+<img src="./assets/invap50screen.gif" width="500" alt="App Walkthrough">
 
-[Animated gif you are not viewing](assets/invap50screen.gif)
 
 ## Attribution
 

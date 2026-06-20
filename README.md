@@ -15,7 +15,7 @@ INVAP is an Argentine technology company with a long history of engineering, sci
 python3 -m http.server 8000
 ```
 
-3. Open http://127.0.0.1:8000/ in your browser.
+3. Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) in your browser.
 
 ## Run
 
@@ -23,8 +23,10 @@ If you already have Python installed, the command above is enough. If you prefer
 
 ## Demo
 
-Watch the screencast demo here: 
-<img src="./assets/invap50screen.gif" width="500" alt="App Walkthrough">
+[![App walkthrough](assets/invap50screen.gif)](https://pablushka.github.io/invap50/)
+
+- Play the live demo: [pablushka.github.io/invap50](https://pablushka.github.io/invap50/)
+- Watch the walkthrough video: [assets/Screencast From 2026-06-20 18-36-24.mp4](assets/Screencast%20From%202026-06-20%2018-36-24.mp4)
 
 
 ## Attribution

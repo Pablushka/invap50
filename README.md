@@ -23,9 +23,9 @@ If you already have Python installed, the command above is enough. If you prefer
 
 ## Demo
 
-Watch the screencast demo here: <video controls src="assets/Screencast From 2026-06-20 18-36-24.mp4" title="Title"></video>
+Watch the screencast demo here: 
 
-- Add your screencast video link here
+[Animated gif you are not viewing](assets/invap50screen.gif)
 
 ## Attribution
 
